@@ -4,7 +4,7 @@
 
 # Start/Stop
 ## Start
-run `start.ps1`
+run `ps ./start.ps1`
 
 ## Stop
-run `stop.p1`
+run `ps ./stop.p1`
