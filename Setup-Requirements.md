@@ -8,12 +8,15 @@
 * Installationspfad (WICHTIG!): U:/XAMPP_5.6.36
 * Bei Bedarf...: [XAMPP WindowsFAQ](https://www.apachefriends.org/faq_windows.html)
 
+***
 # Initial Setup
 run `ps init.ps1`
 
+
+***
 # Start/Stop
 ## Start
 run `ps ./start.ps1`
 
 ## Stop
-run `ps ./stop.p1`
+run `ps ./stop.p1`1. 
