@@ -40,6 +40,12 @@ FitFuerInfo basiert vollständig auf einer LAMP‑ähnlichen Umgebung:
 
 Die Software wird lokal über XAMPP 5.6.36 betrieben und ist damit vollständig offline nutzbar — ideal für Schulrechner und abgeschlossene Testumgebungen.
 
+## Licensing
+Dieses Projekt wird unter der MIT License veröffentlicht. Die Lizenz erlaubt eine freie Nutzung, Veränderung und Weiterverteilung der Software, solange der ursprüngliche Copyright‑Hinweis erhalten bleibt. Details zur Lizenz findest du in der Datei LICENSE.md im root-Verzeichnis des Repository.
+
+## Contributing
+FitFuerInfo ist ein Ausbildungsprojekt und wird ausschließlich innerhalb des Projektteams weiterentwickelt. Externe Beiträge, Pull Requests oder Issues werden nicht angenommen. Alle Regeln für **interne** Mitarbeit, Branch‑Strategie und Code‑Qualität sind in der Datei CONTRIBUTE.md im Repository dokumentiert.
+
 ## Repository & Wiki
-* Code: https://github.com/HartzZFear/FitFuerInfo
-* Wiki: Strukturierte Dokumentation zu Architektur, Modulen, Datenbank, Installation
+* Code: `git clone https://github.com/HartzZFear/FitFuerInfo.git`
+* Wiki: `git clone https://github.com/HartzZFear/FitFuerInfo.wiki.git`
