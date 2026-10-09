@@ -15,17 +15,12 @@ Das Projekt wird als fiktive Firmenlösung für „FitFuerInfo“ umgesetzt. Die
 * Mitarbeiter können eigene/zugewiesene Kursprofile erstellen, bearbeiten, löschen
 * Fremde Profile sind nur lesbar
 * Systemverwalter kann zusätzliche Eigentümer zuweisen
-* Kursprofile enthalten u. a.:
-- maximale Teilnehmerzahl
-- benötigte Softwarepakete
+* Kursprofile enthalten: maximale Teilnehmerzahl, benötigte Softwarepakete
 3. Raumbuchung
 * Alle Mitarbeiter können Räume einsehen und buchen
 * Löschrechte/Erstellrechte: Systemverwalter
 * Bearbeitungsrechte: Systemverwalter und von ihm zugewiesene Bearbeiter
-* Räume enthalten:
-- Anzahl der Arbeitsplätze
-- installierte Software an den Arbeitsplätzen
-- Automatische Prüfung: Passt der Raum zum Kursprofil?
+* Räume enthalten: Anzahl der Arbeitsplätze, installierte Software an den Arbeitsplätzen, Automatische Prüfung: Passt der Raum zum Kursprofil?
 
 ## Technische Grundlage
 FitFuerInfo basiert vollständig auf einer LAMP‑ähnlichen Umgebung:
